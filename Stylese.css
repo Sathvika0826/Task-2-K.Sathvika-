@@ -1,0 +1,217 @@
+/* --- Default (Desktop) Styles (Float-Based) --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+/* Universal box-sizing and clearfix utility */
+* {
+    box-sizing: border-box;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header {
+    padding: 20px;
+    background-color: #d8d8d8;
+}
+
+nav {
+    /* Replaced flex with text-align for centering */
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    background-color: #e9e9e9;
+    border: 1px solid #bbb;
+    padding: 10px 40px;
+    margin: 0 10px;
+    font-weight: bold;
+    /* Replaced flex-item with inline-block */
+    display: inline-block;
+}
+
+.main-content {
+    /* Removed display: flex. The .clearfix class in HTML handles the layout. */
+    padding: 20px;
+}
+
+.left-column {
+    /* Replaced flex: 3 with float and calc() width */
+    float: left;
+    width: calc(75% - 20px); /* 75% width minus the margin */
+    margin-right: 20px;
+}
+
+.hero {
+    position: relative;
+    background: #555 url('hero-background.jpg') no-repeat center center;
+    background-size: cover;
+    color: rgb(247, 244, 244);
+    padding: 80px 40px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.features {
+    /* Removed display: flex. .clearfix in HTML handles layout. */
+}
+
+.feature-box {
+    /* Replaced flex-basis with float and width */
+    float: left;
+    width: 23%;
+    /* Use margin-left to create space-between effect */
+    margin-left: 2.666%;
+    background-color: #e9e9e9;
+    border: 1px solid #ccc;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Remove margin from the first box to align it left */
+.feature-box:first-child {
+    margin-left: 0;
+}
+
+.feature-box i {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.right-column {
+    /* Replaced flex: 1 with float and width */
+    float: left;
+    width: 25%;
+}
+
+.membership-box {
+    background-color: #e9e9e9;
+    border: 1px solid #ccc;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.membership-box .price {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.buy-now {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+/* --- Tablet Styles (Matches Page 5) --- */
+@media (max-width: 900px) {
+    body {
+        padding: 0;
+    }
+
+    nav a {
+        /* Replaced flex-direction: column with display: block */
+        display: block;
+        width: 90%;
+        text-align: center;
+        margin: 5px auto; /* Use auto margin for centering block */
+    }
+
+    .left-column {
+        /* Clear float to stack vertically */
+        float: none;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .right-column {
+        /* Clear float to stack vertically */
+        float: none;
+        width: 100%;
+        /* The .clearfix in the HTML will handle the inner floats */
+    }
+
+    .membership-box {
+        /* Replaced flex-basis: 48% with float and width */
+        width: 48%;
+        float: left;
+    }
+    
+    .membership-box:last-child {
+        float: right;
+    }
+    
+    .features {
+        /* flex-wrap is the default behavior of floats */
+    }
+
+    .feature-box {
+        /* Replaced flex-basis: 48% with float/width */
+        width: 48%;
+        margin-left: 0; /* Reset desktop margin */
+        margin-bottom: 20px;
+    }
+    
+    /* Create 2x2 grid for features */
+    .feature-box:nth-child(odd) {
+        float: left;
+    }
+    .feature-box:nth-child(even) {
+        float: right;
+    }
+}
+
+/* --- Mobile Styles (Matches Page 6) --- */
+@media (max-width: 600px) {
+    .right-column {
+        /* flex-direction: column is achieved by clearing floats */
+    }
+    
+    .membership-box {
+        /* Replaced flex-basis: 100% with float: none */
+        float: none;
+        width: 100%;
+    }
+
+    .feature-box {
+        /* Replaced flex-basis: 100% with float: none */
+        float: none;
+        width: 100%;
+        margin-right: 0; /* Reset any remaining margins */
+    }
+    
+    .hero {
+        padding: 40px 20px;
+    }
+    
+    .hero h1 {
+        font-size: 2em;
+    }
+}
