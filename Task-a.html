@@ -1,93 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Static Website Project</title>
-    <link rel="stylesheet" href="stylesa.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Color Flipper</title>
+  <link rel="stylesheet" href="style-a.css">
 </head>
 <body>
+  <main class="container">
+    <section class="card">
+      <h1 id="colorText">Background Color: #FFFFFF</h1>
+      <div class="controls">
+        <button id="randomBtn" class="btn">Change Color</button>
+        <input id="hexInput" class="hex-input" placeholder="#RRGGBB" maxlength="7">
+        <button id="applyHex" class="btn small">Apply</button>
+      </div>
+      <div class="palette" id="palette"></div>
+    </section>
+  </main>
 
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        
-        <section id="home">
-            <h1>Welcome to Our Website</h1>
-            
-            <p>This is the homepage. We are a company dedicated to providing the best solutions for your needs. Our platform offers a wide variety of tools and services designed to help you succeed. Explore our features and learn more about what we can do for you.</p>
-
-            <h2>All You Need And More</h2>
-            
-            <div>
-                <article>
-                    <h3>10,000+ Templates</h3>
-                    <p>Select from a huge variety of designer-made templates.</p>
-                </article>
-                <article>
-                    <h3>Easy Drag-n-Drop</h3>
-                    <p>Customize anything on your website with simple dragging.</p>
-                </article>
-                <article>
-                    <h3>No Coding</h3>
-                    <p>Visually add, edit, move, and modify with no coding!</p>
-                </article>
-                <article>
-                    <h3>Mobile-Friendly</h3>
-                    <p>Build websites that look great on all modern devices.</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="about">
-            <h2>About Us</h2>
-
-            <div>
-                <span></span>
-                
-                <p>We are a passionate team of developers, designers, and strategists who believe in the power of technology to solve problems. Our mission is to create user-friendly and powerful tools that are accessible to everyone, regardless of technical skill.</p>
-                
-                <p>Our journey began in 2025 with a simple idea, and it has grown into a full-fledged platform serving thousands of users worldwide. We value innovation, collaboration, and customer feedback above all else.</p>
-            </div>
-            
-            <h3>Our Team</h3>
-            <ul>
-                <li>Alex Smith - CEO & Founder</li>
-                <li>Jane Doe - Head of Design</li>
-                <li>Mike Johnson - Lead Engineer</li>
-            </ul>
-        </section>
-
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Have a question? Fill out the form below to get in touch!</p>
-
-            <form action="#" method="post">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required minlength="3" placeholder="At least 3 characters">
-                
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required placeholder="e.g., user@example.com">
-                
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" rows="6" required minlength="10" placeholder="At least 10 characters"></textarea>
-                
-                <button type="submit">Send Message</button>
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025 Static Website. All rights reserved.</p>
-    </footer>
-
+  <script src="script-a.js"></script>
 </body>
 </html>

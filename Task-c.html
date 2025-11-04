@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Video Background</title>
+  <link rel="stylesheet" href="style-c.css">
+</head>
+<body>
+  <div class="hero">
+    <video id="bgVideo" autoplay muted loop playsinline>
+      <!-- Use your own mp4 web-optimized file. Fallback poster set via CSS -->
+      <source src="Kushisingle.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="content">
+      <h1>Welcome to Aurora</h1>
+      <p>Beautiful full-screen video background with overlay and controls</p>
+      <div class="controls">
+        <button id="playPause" class="btn">Pause</button>
+        <button id="muteToggle" class="btn btn-ghost">Unmute</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script-c.js"></script>
+</body>
+</html>

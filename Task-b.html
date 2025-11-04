@@ -1,30 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task 2 - CSS Shapes (Vertical)</title>
-
-    <link rel="stylesheet" href="stylesb.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restaurant Menu</title>
+  <link rel="stylesheet" href="style-b.css">
 </head>
 <body>
-
-   
-
-    <div class="shape-container">
-        <h3>Circle</h3>
-        <div class="shape-circle"></div>
+  <header class="topbar">
+    <div class="brand">Nizambad cafe</div>
+    <div class="actions">
+      <input id="search" placeholder="Search dishes..." />
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="starters">Starters</option>
+        <option value="mains">Mains</option>
+        <option value="desserts">Desserts</option>
+        <option value="drinks">Drinks</option>
+      </select>
     </div>
-    
-    <div class="shape-container">
-        <h3>Triangle</h3>
-        <div class="shape-triangle"></div>
-    </div>
+  </header>
 
-    <div class="shape-container">
-        <h3>Star</h3>
-        <div class="shape-star"></div>
-    </div>
+  <main class="menu-container">
+    <div id="menuGrid" class="grid"></div>
+  </main>
 
+  <script src="script-b.js"></script>
 </body>
 </html>
